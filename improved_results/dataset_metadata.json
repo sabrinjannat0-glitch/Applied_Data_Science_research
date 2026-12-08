@@ -1,0 +1,9 @@
+{
+    "dataset_file": "NVD_Cybersecurity_Dataset.csv",
+    "dataset_sha256": "88ba10a6a13f312053c4ac176827132e3e2471a5a1af0d4e19aae79c28f0baf0",
+    "original_rows": 337705,
+    "original_columns": 19,
+    "validation_year": 2023,
+    "test_start_year": 2024,
+    "random_seed": 42
+}

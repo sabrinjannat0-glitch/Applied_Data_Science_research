@@ -1,0 +1,8 @@
+Model,MAE,RMSE,R2,Train time (s),Predict time (s),Total train time (s),Total predict time (s)
+Mean-score baseline,1.381,1.679,-0.006,0.0,0.0,0.0,0.0
+Ridge (flags),1.39,1.708,-0.042,0.044,0.004,0.044,0.004
+Random Forest,1.325,1.649,0.029,5.369,0.138,5.369,0.138
+XGBoost,1.323,1.635,0.046,1.822,0.088,1.822,0.088
+TF-IDF + Ridge,1.064,1.38,0.32,11.116,3.759,11.116,3.759
+TF-IDF+flags Ridge,1.075,1.413,0.287,4.602,0.031,13.84,4.223
+XGBoost + text (SVD),1.016,1.367,0.333,22.74,0.313,31.978,4.505

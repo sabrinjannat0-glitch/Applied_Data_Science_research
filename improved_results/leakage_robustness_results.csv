@@ -1,0 +1,17 @@
+Model,Evaluation,Test_records,MAE,RMSE,R2
+Mean-score baseline,"Existing model, clean test rows",94041,1.3793,1.6767,-0.0058
+Mean-score baseline,"Existing model, rows WITH wording",861,1.5792,1.8968,-0.2473
+Ridge (flags),"Existing model, clean test rows",94041,1.388,1.706,-0.0412
+Ridge (flags),"Existing model, rows WITH wording",861,1.567,1.8879,-0.2358
+Random Forest,"Existing model, clean test rows",94041,1.3254,1.6495,0.0266
+Random Forest,"Existing model, rows WITH wording",861,1.2076,1.5711,0.1442
+XGBoost,"Existing model, clean test rows",94041,1.309,1.6128,0.0695
+XGBoost,"Existing model, rows WITH wording",861,1.2253,1.5613,0.1549
+TF-IDF + Ridge,"Existing model, clean test rows",94041,1.0695,1.385,0.3137
+TF-IDF + Ridge,"Existing model, rows WITH wording",861,0.4344,0.6953,0.8324
+TF-IDF+flags Ridge,"Existing model, clean test rows",94041,1.081,1.4179,0.2807
+TF-IDF+flags Ridge,"Existing model, rows WITH wording",861,0.4571,0.694,0.833
+XGBoost + text (SVD),"Existing model, clean test rows",94041,1.0351,1.3727,0.3259
+XGBoost + text (SVD),"Existing model, rows WITH wording",861,0.7755,1.1091,0.5735
+TF-IDF + Ridge,Retrained without CVSS wording,94041,1.067,1.3828,0.316
+XGBoost + text (SVD),Retrained without CVSS wording,94041,1.0269,1.3641,0.3343

@@ -1,0 +1,5 @@
+Partition,Rows,Mean_CVSS
+Development training,191933,6.8026014286235315
+Validation,28813,6.787439697358831
+Final training,220746,6.800622434834606
+Final test,94902,6.66695011696276

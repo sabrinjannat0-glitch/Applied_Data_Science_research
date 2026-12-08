@@ -1,0 +1,4 @@
+Set,Records,With_CVSS_wording,Percent,Mean_score_with,Mean_score_without
+All scored CVEs,315648,5323,1.69,6.251,6.769
+Final training (<=2023),220746,4462,2.02,6.307,6.811
+Test (2024-2026),94902,861,0.91,5.956,6.673
